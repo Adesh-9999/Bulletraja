@@ -1,0 +1,121 @@
+ *{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+
+ }
+ body{
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+
+ }
+ 
+ header{
+        
+    
+        row-gap: 0;
+        left: 0;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        background-color: white;
+     
+
+    }
+    #one{
+        display: flex;
+        width: 30%;
+
+    }
+    #two{
+        
+        display: flex;
+        width: 60%;
+        align-items: center;
+        justify-content: space-between;
+        /* padding: 10px; */
+        
+    
+    }
+        #two a{
+        text-decoration: none;
+        font-size: 26px;
+        color: black;
+        font-weight: bold;
+    
+    }
+    #two a::after{
+    content: "";
+    display: block;
+    height: 2px;
+    background: linear-gradient(90deg, red, white,red);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+  }
+
+     #two a:hover::after{
+    transform: scaleX(1); 
+   }
+
+
+    .footer {
+  background-color: #0c0c0c;
+   background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        justify-content: flex-start;
+        display: flex;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 200px;
+  margin: 20px;
+}
+
+.footer-section h3 {
+  color: #f9f6f6;
+  margin-bottom: 10px;
+}
+
+.footer-section p, .footer-section li {
+  color: #fefcfc;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.footer-section a {
+  color: #fefcfc;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section input {
+  padding: 8px;
+  width: 70%;
+  border: none;
+  border-radius: 3px;
+}
+
+.footer-section button {
+  background-color: red;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 3px;
+}
